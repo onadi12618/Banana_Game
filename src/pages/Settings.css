@@ -1,0 +1,247 @@
+.settings-page {
+    max-width: 560px;
+    margin: 2rem auto;
+    padding: 0 1.5rem 2rem;
+}
+
+.settings-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.settings-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #b45309;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    transition: color 0.2s ease;
+}
+
+.settings-back:hover {
+    color: #ea580c;
+}
+
+.settings-title {
+    font-family: 'DynaPuff', cursive;
+    font-size: 2rem;
+    color: #b45309;
+    margin: 0 0 0.25rem 0;
+}
+
+.settings-subtitle {
+    font-size: 1rem;
+    color: #92400e;
+    margin: 0;
+}
+
+.settings-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.settings-section {
+    background-color: #fffbeb;
+    border: 2px solid #fef08a;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.settings-section-title {
+    font-family: 'DynaPuff', cursive;
+    font-size: 1.2rem;
+    color: #b45309;
+    margin: 0 0 1.25rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.settings-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.settings-row:last-of-type {
+    margin-bottom: 0;
+}
+
+.settings-row-slider {
+    margin-top: 0.75rem;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.settings-label {
+    font-weight: 600;
+    color: #78350f;
+    font-size: 1rem;
+}
+
+.settings-toggle {
+    width: 48px;
+    height: 26px;
+    border-radius: 13px;
+    background: #e2e8f0;
+    border: 2px solid #cbd5e1;
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    transition: background 0.2s ease, border-color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.settings-toggle.on {
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    border-color: #ea580c;
+}
+
+.settings-toggle-knob {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.settings-toggle.on .settings-toggle-knob {
+    transform: translateX(22px);
+}
+
+.settings-slider-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.settings-slider-icon {
+    color: #92400e;
+    flex-shrink: 0;
+}
+
+.settings-slider {
+    flex: 1;
+    height: 8px;
+    -webkit-appearance: none;
+    appearance: none;
+    background: #fef08a;
+    border-radius: 4px;
+    outline: none;
+}
+
+.settings-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(234, 88, 12, 0.4);
+    border: 2px solid white;
+}
+
+.settings-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    cursor: pointer;
+    border: 2px solid white;
+    box-shadow: 0 2px 6px rgba(234, 88, 12, 0.4);
+}
+
+.settings-slider-value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #92400e;
+    min-width: 3ch;
+}
+
+.settings-options {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.settings-theme-options {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.settings-theme-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    border: 2px solid #fef08a;
+    background: #fefce8;
+    color: #78350f;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: 'Fredoka', sans-serif;
+    transition: all 0.2s ease;
+}
+
+.settings-theme-option:hover {
+    border-color: #facc15;
+    background: #fef08a;
+}
+
+.settings-theme-option.active {
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    border-color: #ea580c;
+    color: white;
+}
+
+.settings-option {
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    border: 2px solid #fef08a;
+    background: #fefce8;
+    color: #78350f;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: 'Fredoka', sans-serif;
+    transition: all 0.2s ease;
+}
+
+.settings-option:hover {
+    border-color: #facc15;
+    background: #fef08a;
+}
+
+.settings-option.active {
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    border-color: #ea580c;
+    color: white;
+}
+
+.settings-hint {
+    font-size: 0.85rem;
+    color: #92400e;
+    margin: 0.5rem 0 0 0;
+    opacity: 0.9;
+}
+
+@media (max-width: 500px) {
+    .settings-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,45 @@
+/* Landing page: use login/register (auth) UI colors for buttons and text */
+
+.landing-page .title,
+.landing-page .landing-card-title {
+    color: #b45309 !important;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+.landing-page .landing-subtitle,
+.landing-page .landing-card-desc {
+    color: #92400e !important;
+}
+
+.landing-page .landing-card {
+    background: #fffbeb;
+    border: 2px solid #fef08a;
+}
+
+/* Primary button: match auth .btn-orange (Login / Claim Account) */
+.landing-page .btn-primary {
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 10px rgba(234, 88, 12, 0.3);
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.landing-page .btn-primary:hover {
+    background: linear-gradient(180deg, #fb923c 0%, #ea580c 100%);
+    box-shadow: 0 6px 15px rgba(234, 88, 12, 0.4);
+}
+
+/* Secondary button: match auth tab / cream style */
+.landing-page .btn-secondary {
+    background: white;
+    color: #b45309;
+    border: 2px solid #fef08a;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.landing-page .btn-secondary:hover {
+    background: #fefce8;
+    border-color: #facc15;
+    color: #ea580c;
+}

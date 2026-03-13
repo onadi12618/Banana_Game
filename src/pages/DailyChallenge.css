@@ -1,0 +1,174 @@
+.daily-page {
+    max-width: 560px;
+    margin: 2rem auto;
+    padding: 0 1.5rem 2rem;
+}
+
+.daily-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #b45309;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    transition: color 0.2s ease;
+}
+
+.daily-back:hover {
+    color: #ea580c;
+}
+
+.daily-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.daily-date-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #fffbeb;
+    border: 2px solid #fef08a;
+    border-radius: 2rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #92400e;
+    margin-bottom: 1rem;
+}
+
+.daily-title {
+    font-family: 'DynaPuff', cursive;
+    font-size: 1.75rem;
+    color: #b45309;
+    margin: 0 0 0.35rem 0;
+}
+
+.daily-subtitle {
+    font-size: 1rem;
+    color: #92400e;
+    margin: 0;
+}
+
+.daily-card {
+    background: #fffbeb;
+    border: 2px solid #fef08a;
+    border-radius: 1.25rem;
+    padding: 1.75rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.daily-card-title {
+    font-family: 'DynaPuff', cursive;
+    font-size: 1.25rem;
+    color: #b45309;
+    margin: 0 0 0.75rem 0;
+}
+
+.daily-card-desc {
+    font-size: 1rem;
+    color: #78350f;
+    line-height: 1.5;
+    margin: 0 0 1.25rem 0;
+}
+
+.daily-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+}
+
+.daily-feature {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.95rem;
+    color: #92400e;
+    font-weight: 500;
+}
+
+.daily-feature svg {
+    color: #b45309;
+    flex-shrink: 0;
+}
+
+.daily-play-wrap {
+    text-align: center;
+}
+
+.daily-play-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 200px;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 1rem;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.daily-play-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(234, 88, 12, 0.45);
+}
+
+.daily-countdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    padding: 1rem;
+    background: #fefce8;
+    border: 2px solid #fef08a;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+    color: #78350f;
+}
+
+.daily-countdown svg {
+    color: #b45309;
+}
+
+.daily-countdown-value {
+    color: #ea580c;
+    margin-left: 0.25rem;
+}
+
+.daily-how {
+    margin-bottom: 1rem;
+}
+
+.daily-section-title {
+    font-family: 'DynaPuff', cursive;
+    font-size: 1.15rem;
+    color: #b45309;
+    margin: 0 0 0.75rem 0;
+}
+
+.daily-steps {
+    margin: 0;
+    padding-left: 1.25rem;
+    color: #78350f;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.daily-steps li {
+    margin-bottom: 0.4rem;
+}
+
+.daily-steps li:last-child {
+    margin-bottom: 0;
+}
